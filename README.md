@@ -4,6 +4,8 @@ AI/ML Engineer | Python, FastAPI, LLMs & RAG, Computer Vision | Building AI prod
 
 AI/ML engineer building AI products with Python, FastAPI, LLMs & RAG, and computer vision.
 
+TikTok: [@tensoricaisolutions](https://www.tiktok.com/@tensoricaisolutions)
+
 ## Skills
 
 ### Programming / Backend
@@ -13,7 +15,6 @@ AI/ML engineer building AI products with Python, FastAPI, LLMs & RAG, and comput
 ### AI / ML
 - scikit-learn, XGBoost, TensorFlow, Keras, PyTorch
 - Transformers / Hugging Face, LLMs, RAG, SHAP
-- Pandas, NumPy
 
 ### NLP & Computer Vision
 - NLP, sentiment / emotion detection
@@ -24,7 +25,6 @@ AI/ML engineer building AI products with Python, FastAPI, LLMs & RAG, and comput
 
 ### Tools / Deployment
 - Docker, Git / GitHub, Linux, Jupyter, Railway CI/CD
-- PostgreSQL, MongoDB
 
 ## Projects
 
